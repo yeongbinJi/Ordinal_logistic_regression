@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cumulative_logit",
+  "source_file": "누적 로짓 코드.sas",
+  "source_blob_sha": "368bb6f81fab0506ce1e15504778341d656a3aaa",
+  "source_commit": "4f5dd94af74fe37714c14e251e9db53bbe5b6eb6",
+  "notes": "Cumulative logit / ordinal PROC LOGISTIC script (two CLASS/MODEL specs against outcome Y, then PROC PRINT of the OUTPUT dataset). Original ran against an SPSS-imported survey dataset not present in the repo; added a 20-row mock survey dataset (binary indicators A-K, four-point Likert items Q1-Q4/Q29) matching the script's variable names so both PROC LOGISTIC calls and PROC PRINT run unmodified."
+}
